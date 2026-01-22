@@ -22,13 +22,16 @@ class User extends Authenticatable
         'email',
         'password',
 
-        
+
         'last_name',
         'birthday',
         'gender',
         'phone',
         'address',
         'zip',
+
+        'profile_image',
+        'cover_image',
     ];
 
 

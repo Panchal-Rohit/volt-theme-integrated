@@ -20,14 +20,16 @@ return new class extends Migration
             $table->string('password');
 
             // OPTIONAL PROFILE FIELDS
-           
             $table->string('last_name')->nullable();
             $table->date('birthday')->nullable();
             $table->string('gender')->nullable();
             $table->string('phone')->nullable();
-
             $table->string('address')->nullable();
             $table->string('zip')->nullable();
+
+            // IMAGE FIELDS
+            $table->string('profile_image')->nullable();
+            $table->string('cover_image')->nullable();
 
             $table->timestamp('email_verified_at')->nullable();
             $table->rememberToken();
